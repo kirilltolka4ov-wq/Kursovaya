@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SM Fitness</title>
+    <meta name="description" content="Фитнес-клуб SM Fitness: абонементы, клуб, запись." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div id="cursorGlow" aria-hidden="true"></div>
+    <div id="scrollProgress" class="skroll-liniya"></div>
+
+    <header class="shapka">
+      <div class="konteyner navig navig-shapka">
+        <a class="logotip-ssylka" href="./index.html" aria-label="SM Fit — на главную">
+          <span class="logotip-obvodka" aria-hidden="true">
+            <span class="logotip-chast">SM</span>
+            <span class="logotip-chast logotip-chast-fit"><span class="logotip-f">F</span>it</span>
+          </span>
+        </a>
+        <nav class="menyu" aria-label="Меню">
+          <a href="./index.html" class="nazhatie">Главная</a>
+          <a href="./plans.html" class="nazhatie">Абонементы</a>
+          <a href="./club.html" class="nazhatie">Клуб</a>
+          <a href="./index.html?auth=login" class="nazhatie menyu-vhod">Вход</a>
+          <a href="./index.html?auth=register" class="nazhatie menyu-vhod">Регистрация</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="geroj">
+        <video id="heroVideo" class="geroj-video" autoplay muted loop playsinline preload="metadata">
+          <source src="./images/home/hero.mp4" type="video/mp4" />
+          <source src="https://cdn.coverr.co/videos/coverr-gym-workout-1579/1080p.mp4" type="video/mp4" />
+        </video>
+        <div class="geroj-zatem"></div>
+        <div class="konteyner geroj-tekst">
+          <p class="metka">SM Fitness</p>
+          <h1>Светлое пространство для силы и ритма</h1>
+          <p id="visibilityStatus">Видео активно</p>
+          <button id="openVideoModalBtn" class="knopka knopka-bel nazhatie" type="button">Смотреть в окне</button>
+        </div>
+      </section>
+
+      <section id="gallery" class="blok blok-centr">
+        <div class="konteyner">
+          <h2>Клуб в кадрах</h2>
+          <div class="galereya-setka" role="list">
+            <figure class="galereya-kart" role="listitem">
+              <img
+                class="galereya-img"
+                src="./images/home/gallery-1.png"
+                alt="Кардио-зона"
+                loading="lazy"
+                decoding="async"
+                onerror="this.onerror=null;this.src='./images/home/gallery-1.svg'"
+              />
+            </figure>
+            <figure class="galereya-kart" role="listitem">
+              <img
+                class="galereya-img"
+                src="./images/home/gallery-2.png"
+                alt="Силовой зал"
+                loading="lazy"
+                decoding="async"
+                onerror="this.onerror=null;this.src='./images/home/gallery-2.svg'"
+              />
+            </figure>
+            <figure class="galereya-kart galereya-kart-shirokaya" role="listitem">
+              <img
+                class="galereya-img"
+                src="./images/home/gallery-3.png"
+                alt="Силовой блок и зона тренажёров"
+                loading="lazy"
+                decoding="async"
+                onerror="this.onerror=null;this.src='./images/home/gallery-3.svg'"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="plans" class="blok">
+        <div class="konteyner">
+          <h2>Абонементы</h2>
+          <p class="vvedenie">
+            Выберите формат под свой график. Точную стоимость и акции уточняйте в клубе или в контактах.
+          </p>
+          <div id="plansGrid" class="tarify"></div>
+        </div>
+      </section>
+
+      <section id="form" class="blok blok-sery blok-centr pojavilos" data-lenty>
+        <div class="konteyner">
+          <h2>Подбор абонемента</h2>
+
+          <form id="clientForm" class="forma">
+            <label>Имя
+              <input class="pole-sokhr" name="name" placeholder="Ваше имя" />
+            </label>
+            <label>Возраст
+              <input class="pole-sokhr" name="age" type="number" min="10" max="90" placeholder="Например: 24" />
+            </label>
+            <label>Телефон
+              <input class="pole-sokhr" name="phone" placeholder="+7..." />
+            </label>
+            <label>Цель
+              <select class="pole-sokhr" name="goal">
+                <option value="">Выберите</option>
+                <option value="Похудение">Похудение</option>
+                <option value="Набор массы">Набор массы</option>
+                <option value="Поддержание формы">Поддержание формы</option>
+              </select>
+            </label>
+            <label>Тип абонемента
+              <select class="pole-sokhr" name="plan">
+                <option value="">Выберите</option>
+                <option value="Гостевой визит">Гостевой визит</option>
+                <option value="Безлимит 3 месяца">Безлимит 3 месяца</option>
+                <option value="Годовой">Годовой</option>
+              </select>
+            </label>
+            <label>Частота в неделю
+              <select class="pole-sokhr" name="frequency">
+                <option value="">Выберите</option>
+                <option value="1-2">1-2</option>
+                <option value="3-4">3-4</option>
+                <option value="5+">5+</option>
+              </select>
+            </label>
+            <label>Комментарий
+              <textarea class="pole-sokhr" name="comment" rows="3" placeholder="Цель тренировок"></textarea>
+            </label>
+
+            <div class="forma-knopki">
+              <button id="generateBtn" class="knopka nazhatie" type="button">Идея плана</button>
+              <button id="saveBtn" class="knopka knopka-zelen nazhatie" type="button">Сохранить</button>
+            </div>
+
+            <div class="grafik">
+              <div>Заполнено: <span id="formPercent">0%</span></div>
+              <div class="grafik-fon"><div id="formBar" class="grafik-zaliv"></div></div>
+            </div>
+            <div id="planHint" class="podskazka">Рекомендация появится после заполнения анкеты.</div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="loginModal" class="okno" aria-hidden="true">
+      <div class="okno-fon" data-zakryt-vhod></div>
+      <div class="okno-boksy okno-boksy-uzk">
+        <button class="krest nazhatie" type="button" data-zakryt-vhod>×</button>
+        <h3>Вход</h3>
+        <form id="loginForm" class="forma-min">
+          <label>Email
+            <input name="email" type="email" required autocomplete="username" />
+          </label>
+          <label>Пароль
+            <input name="password" type="password" required autocomplete="current-password" />
+          </label>
+          <button class="knopka knopka-zelen nazhatie" type="submit">Войти</button>
+        </form>
+        <p id="loginStatus" class="podskazka"></p>
+      </div>
+    </div>
+
+    <div id="registerModal" class="okno" aria-hidden="true">
+      <div class="okno-fon" data-zakryt-reg></div>
+      <div class="okno-boksy okno-boksy-uzk">
+        <button class="krest nazhatie" type="button" data-zakryt-reg>×</button>
+        <h3>Регистрация</h3>
+        <form id="registerForm" class="forma-min">
+          <label>Имя
+            <input name="name" required autocomplete="name" />
+          </label>
+          <label>Email
+            <input name="email" type="email" required autocomplete="email" />
+          </label>
+          <label>Телефон
+            <input name="phone" required autocomplete="tel" />
+          </label>
+          <label>Пароль
+            <input name="password" type="password" required autocomplete="new-password" />
+          </label>
+          <button class="knopka knopka-zelen nazhatie" type="submit">Зарегистрироваться</button>
+        </form>
+        <p id="registerStatus" class="podskazka"></p>
+      </div>
+    </div>
+
+    <div id="videoModal" class="okno" aria-hidden="true">
+      <div class="okno-fon" data-zakryt-video></div>
+      <div class="okno-boksy okno-boksy-video">
+        <button class="krest nazhatie" type="button" data-zakryt-video>×</button>
+        <video controls autoplay muted playsinline>
+          <source src="./images/home/hero.mp4" type="video/mp4" />
+          <source src="https://cdn.coverr.co/videos/coverr-gym-workout-1579/1080p.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </body>
+</html>

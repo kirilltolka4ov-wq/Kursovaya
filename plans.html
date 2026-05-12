@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SM Fitness | Абонементы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div id="cursorGlow" aria-hidden="true"></div>
+    <div id="scrollProgress" class="skroll-liniya"></div>
+
+    <header class="shapka">
+      <div class="konteyner navig navig-shapka">
+        <a class="logotip-ssylka" href="./index.html">
+          <span class="logotip-obvodka" aria-hidden="true">
+            <span class="logotip-chast">SM</span>
+            <span class="logotip-chast logotip-chast-fit"><span class="logotip-f">F</span>it</span>
+          </span>
+        </a>
+        <nav class="menyu">
+          <a href="./index.html" class="nazhatie">Главная</a>
+          <a href="./plans.html" class="nazhatie">Абонементы</a>
+          <a href="./club.html" class="nazhatie">Клуб</a>
+          <a href="./index.html?auth=login" class="nazhatie menyu-vhod">Вход</a>
+          <a href="./index.html?auth=register" class="nazhatie menyu-vhod">Регистрация</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="blok blok-centr">
+        <div class="konteyner">
+          <h1>Абонементы SM Fitness</h1>
+          <p class="vvedenie">Тарифы оформляются в клубе — подберём вариант под ваш график и цели.</p>
+
+          <div class="tarify">
+            <article class="tarif tarif-gost">
+              <div class="tarif-verh">
+                <span class="tarif-metka">1 день</span>
+                <span class="tarif-podpis">Абонемент</span>
+              </div>
+              <h2 class="tarif-zag">Гостевой визит</h2>
+              <p class="tarif-tekst">Часы в день визита не ограничены.</p>
+              <ul class="tarif-spisok">
+                <li>Зал и функционал</li>
+                <li>Консультация администратора</li>
+                <li>Группы — по расписанию</li>
+              </ul>
+            </article>
+            <article class="tarif tarif-kvartal">
+              <div class="tarif-verh">
+                <span class="tarif-metka">90 дней</span>
+                <span class="tarif-podpis">Абонемент</span>
+              </div>
+              <h2 class="tarif-zag">Безлимит 3 месяца</h2>
+              <p class="tarif-tekst">Войти в ритм и закрепить результат.</p>
+              <ul class="tarif-spisok">
+                <li>Безлимит в часы работы</li>
+                <li>Заморозка до 14 дней</li>
+                <li>Сопровождение в первый месяц</li>
+              </ul>
+            </article>
+            <article class="tarif tarif-god">
+              <div class="tarif-verh">
+                <span class="tarif-metka">12 мес.</span>
+                <span class="tarif-podpis">Абонемент</span>
+              </div>
+              <h2 class="tarif-zag">Годовой</h2>
+              <p class="tarif-tekst">Для регулярных тренировок.</p>
+              <ul class="tarif-spisok">
+                <li>Безлимит на срок</li>
+                <li>До 45 дней заморозки</li>
+                <li>Приоритет на группы</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="form" class="blok blok-sery blok-centr">
+        <div class="konteyner">
+          <h2>Запись и заявка</h2>
+          <p class="vvedenie">Заполните форму — данные уйдут в Telegram (при настройке бота в app.js).</p>
+
+          <div class="stek-centr">
+            <form id="clientFormPlans" class="forma">
+              <label>Имя
+                <input class="pole-sokhr" name="name" placeholder="Ваше имя" />
+              </label>
+              <label>Телефон
+                <input class="pole-sokhr" name="phone" placeholder="+7..." />
+              </label>
+              <label>Тип абонемента
+                <select class="pole-sokhr" name="plan">
+                  <option value="">Выберите</option>
+                  <option value="Гостевой визит">Гостевой визит</option>
+                  <option value="Безлимит 3 месяца">Безлимит 3 месяца</option>
+                  <option value="Годовой">Годовой</option>
+                </select>
+              </label>
+              <label>Комментарий
+                <textarea class="pole-sokhr" name="comment" rows="3"></textarea>
+              </label>
+              <div class="forma-knopki">
+                <button id="generateBtnPlans" class="knopka nazhatie" type="button">Идея плана</button>
+                <button id="saveBtnPlans" class="knopka knopka-zelen nazhatie" type="button">Сохранить и отправить</button>
+              </div>
+              <div class="grafik">
+                <div>Заполнено: <span id="formPercent">0%</span></div>
+                <div class="grafik-fon"><div id="formBar" class="grafik-zaliv"></div></div>
+              </div>
+            </form>
+
+            <form id="consultForm" class="forma forma-dop">
+              <h3 style="margin: 0 0 8px">Звонок тренера</h3>
+              <label>Удобное время
+                <select name="udobnoeVremya">
+                  <option>Утро</option>
+                  <option>День</option>
+                  <option>Вечер</option>
+                </select>
+              </label>
+              <label>Цель
+                <textarea name="tsel" rows="3" placeholder="Запрос"></textarea>
+              </label>
+              <button id="otpravitKonsult" class="knopka nazhatie" type="button">Отправить</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

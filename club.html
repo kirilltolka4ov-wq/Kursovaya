@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SM Fitness | Клуб</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div id="cursorGlow" aria-hidden="true"></div>
+    <div id="scrollProgress" class="skroll-liniya"></div>
+
+    <header class="shapka">
+      <div class="konteyner navig navig-shapka">
+        <a class="logotip-ssylka" href="./index.html">
+          <span class="logotip-obvodka" aria-hidden="true">
+            <span class="logotip-chast">SM</span>
+            <span class="logotip-chast logotip-chast-fit"><span class="logotip-f">F</span>it</span>
+          </span>
+        </a>
+        <nav class="menyu">
+          <a href="./index.html" class="nazhatie">Главная</a>
+          <a href="./plans.html" class="nazhatie">Абонементы</a>
+          <a href="./club.html" class="nazhatie">Клуб</a>
+          <a href="./index.html?auth=login" class="nazhatie menyu-vhod">Вход</a>
+          <a href="./index.html?auth=register" class="nazhatie menyu-vhod">Регистрация</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="blok blok-centr">
+        <div class="konteyner">
+          <h1>О клубе SM Fitness</h1>
+          <p class="vvedenie">
+            Городской клуб: чистое пространство, понятный сервис, спокойная атмосфера — от первого визита до годового абонемента.
+          </p>
+
+          <article class="statya">
+            <h2>Пространство и оборудование</h2>
+            <p>
+              Зона кардио, силовой блок со свободными весами и кабелями, площадка для функционала и групп. Вентиляция и свет — для комфорта в любое время; в раздевалках — душ и сейфы.
+            </p>
+
+            <h2>Направления и команда</h2>
+            <p>
+              Тренеры по силе, функционалу, мобильности и восстановлению. Группы: интервалы, стретчинг, вводные для новичков — расписание у администратора.
+            </p>
+            <ul>
+              <li>Персонал и малые группы — по записи</li>
+              <li>Консультации по технике</li>
+              <li>Возвращение после перерыва — по согласованию</li>
+            </ul>
+
+            <h2>Для кого клуб</h2>
+            <p>
+              Начинающим и опытным: план под цели — похудение, сила, форма или старты. Администратор поможет с абонементом и заморозкой.
+            </p>
+
+            <h2>Правила и комфорт</h2>
+            <p>
+              Чистота в залах, вовремя освобождать тренажёры, уважение к гостям. Полотенца и вода — с собой или на ресепшене. Подробности — в документах на сайте.
+            </p>
+          </article>
+        </div>
+
+        <div class="karta-blok" aria-labelledby="club-map-title">
+          <div class="karta-zagolovok">
+            <h2 id="club-map-title">Как нас найти</h2>
+          </div>
+          <div class="karta-na-vsyu">
+            <div class="karta-ramka karta-ramka-pol">
+              <iframe
+                class="karta-iframe"
+                title="SM Fitness на карте"
+                src="https://api-maps.yandex.ru/frame/v1/-/CPgUmYMV?lang=ru_RU"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="blok blok-sery blok-centr">
+        <div class="konteyner">
+          <h2>Дополнительные формы</h2>
+          <p class="vvedenie">Заявки уходят в Telegram при настройке бота.</p>
+
+          <div class="stek-centr">
+            <form id="formaZamorozka" class="forma">
+              <h3 style="margin: 0 0 8px">Заморозка абонемента</h3>
+              <label>Период
+                <input name="period" type="text" placeholder="01.06 - 15.06" />
+              </label>
+              <label>Причина
+                <textarea name="prichina" rows="3"></textarea>
+              </label>
+              <button id="knopkaZamorozka" class="knopka knopka-zelen nazhatie" type="button">Отправить</button>
+            </form>
+
+            <form id="formaProbnoe" class="forma forma-dop">
+              <h3 style="margin: 0 0 8px">Пробное занятие</h3>
+              <label>Направление
+                <select name="napravlenie">
+                  <option>Функционал</option>
+                  <option>Стретчинг</option>
+                  <option>Силовая</option>
+                </select>
+              </label>
+              <label>Уровень
+                <select name="uroven">
+                  <option>Новичок</option>
+                  <option>Средний</option>
+                  <option>Продвинутый</option>
+                </select>
+              </label>
+              <button id="knopkaProbnoe" class="knopka knopka-zelen nazhatie" type="button">Записаться</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

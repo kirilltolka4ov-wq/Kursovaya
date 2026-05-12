@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#31d0aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="#0b1220"/>
+  <circle cx="260" cy="210" r="190" fill="#7c5cff" opacity="0.22"/>
+  <circle cx="920" cy="160" r="250" fill="#31d0aa" opacity="0.16"/>
+
+  <g transform="translate(230,210)">
+    <rect x="0" y="110" width="420" height="320" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+    <rect x="36" y="70" width="340" height="140" rx="18" fill="rgba(0,0,0,0.20)" stroke="rgba(255,255,255,0.10)"/>
+    <rect x="58" y="96" width="296" height="14" rx="7" fill="rgba(255,255,255,0.18)"/>
+    <rect x="58" y="126" width="236" height="14" rx="7" fill="rgba(255,255,255,0.14)"/>
+    <rect x="58" y="156" width="266" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+    <text x="58" y="205" fill="#aab6d8" font-size="18" font-family="Segoe UI, Arial">>:C<5=BK</text>
+  </g>
+
+  <g transform="translate(650,250)">
+    <rect x="0" y="90" width="320" height="260" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.10)"/>
+    <path d="M60 160 h200 l-30 -40 h-140 z" fill="url(#g)" opacity="0.9"/>
+    <rect x="60" y="160" width="200" height="120" rx="14" fill="rgba(0,0,0,0.22)" stroke="rgba(255,255,255,0.10)"/>
+    <circle cx="110" cy="310" r="26" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.10)"/>
+    <circle cx="230" cy="310" r="26" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="70" y="140" fill="#e9eefc" font-size="22" font-family="Segoe UI, Arial" font-weight="700">>AK;:0</text>
+  </g>
+</svg>

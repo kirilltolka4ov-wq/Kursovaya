@@ -1,0 +1,722 @@
+
+:root {
+  --fon: #f4f5f3;
+  --fon-2: #dde5df;
+  --tekst: #2d3430;
+  --akcent: #7d9a8c;
+  --akcent-2: #9db2a6;
+  --granica: rgba(75, 88, 80, 0.14);
+  --forma-fon: #eef3ef;
+  --kursor-x: 50vw;
+  --kursor-y: 50vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--tekst);
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(240px circle at var(--kursor-x) var(--kursor-y), rgba(120, 165, 135, 0.14), transparent 70%),
+    radial-gradient(440px circle at var(--kursor-x) var(--kursor-y), rgba(100, 140, 118, 0.085), transparent 64%),
+    var(--fon);
+}
+
+body.kursor-ssylka {
+  cursor: pointer;
+}
+
+.konteyner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+
+
+
+.shapka {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(244, 245, 243, 0.94);
+  border-bottom: 1px solid var(--granica);
+}
+
+.navig {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 64px;
+}
+
+.navig-shapka {
+  min-height: 72px;
+  gap: clamp(12px, 2.5vw, 28px);
+}
+
+.logotip-ssylka {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logotip-obvodka {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.26em;
+  font-family: Fredoka, "Segoe UI", sans-serif;
+  font-weight: 500;
+  font-size: clamp(1.5rem, 3.5vw, 1.95rem);
+  letter-spacing: 0.05em;
+  color: transparent;
+  -webkit-text-stroke: 1.05px #5a6d62;
+}
+
+.logotip-chast-fit {
+  font-weight: 400;
+  font-size: 0.93em;
+}
+
+.logotip-f {
+  font-weight: 600;
+}
+
+.menyu {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(6px, 1.5vw, 16px);
+  margin-left: 0;
+}
+
+.menyu a {
+  flex: 1 1 0;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  font-size: clamp(0.85rem, 1.1vw, 1rem);
+  padding: 8px 4px;
+  border-radius: 10px;
+}
+
+.menyu a:hover {
+  background: rgba(110, 130, 118, 0.09);
+}
+
+.menyu-vhod {
+  border: 1.5px solid rgba(90, 100, 92, 0.22);
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  padding: 7px 12px;
+  max-width: 160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+.knopka {
+  border: 1px solid var(--granica);
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 16px;
+  color: var(--tekst);
+  cursor: pointer;
+}
+
+.knopka-zelen {
+  background: var(--akcent);
+  color: #fafafa;
+  border-color: transparent;
+}
+
+.knopka-bel {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+
+
+
+.geroj {
+  min-height: 70vh;
+  position: relative;
+  overflow: visible;
+  isolation: isolate;
+}
+
+.geroj::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    radial-gradient(380px circle at var(--kursor-x) var(--kursor-y), rgba(235, 245, 236, 0.38), transparent 66%),
+    radial-gradient(540px circle at var(--kursor-x) var(--kursor-y), rgba(200, 220, 205, 0.16), transparent 60%);
+  background-attachment: fixed;
+}
+
+.geroj-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.geroj-zatem {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(105deg, rgba(35, 48, 42, 0.48), rgba(48, 58, 52, 0.22));
+}
+
+.geroj-tekst {
+  position: relative;
+  z-index: 3;
+  color: #fff;
+  padding-top: 100px;
+  padding-bottom: 40px;
+}
+
+.geroj-tekst h1 {
+  max-width: 720px;
+  font-size: clamp(1.85rem, 4.5vw, 3rem);
+  margin: 10px 0 12px;
+  line-height: 1.15;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.28);
+}
+
+.metka {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+  opacity: 0.95;
+}
+
+
+
+
+.blok {
+  padding: 48px 0;
+}
+
+.blok-sery {
+  background: var(--fon-2);
+}
+
+.blok-centr {
+  text-align: center;
+}
+
+.vvedenie {
+  max-width: 680px;
+  margin: 0 auto 24px;
+  line-height: 1.55;
+  color: #4a5550;
+  text-align: center;
+}
+
+
+
+.galereya-setka {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  max-width: 1000px;
+  margin: 16px auto 0;
+}
+
+.galereya-kart {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(55, 65, 58, 0.08);
+}
+
+.galereya-kart-shirokaya {
+  grid-column: 1 / -1;
+}
+
+.galereya-img {
+  width: 100%;
+  height: clamp(200px, 32vw, 320px);
+  object-fit: cover;
+  display: block;
+}
+
+.galereya-kart-shirokaya .galereya-img {
+  height: clamp(220px, 36vw, 360px);
+}
+
+
+
+.tarify {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  justify-items: center;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.tarif {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+
+  border-radius: 30px;
+  padding: 32px 28px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  color: #f7f9f7;
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 10px 30px rgba(30,40,35,0.18),
+    inset 0 1px 0 rgba(255,255,255,0.08);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.tarif:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 18px 40px rgba(30,40,35,0.24),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+}
+
+.tarif::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top right,
+    rgba(255,255,255,0.16),
+    transparent 40%);
+  pointer-events: none;
+}
+
+.tarif > * {
+  position: relative;
+  z-index: 1;
+}
+
+.tarif-gost {
+  background: linear-gradient(145deg, #7f958a, #55655f);
+}
+
+.tarif-kvartal {
+  background: linear-gradient(145deg, #6f8b84, #445852);
+}
+
+.tarif-god {
+  background: linear-gradient(145deg, #869176, #55624d);
+}
+
+.tarif-verh {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tarif-metka {
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.35);
+  background: rgba(255,255,255,0.08);
+
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.tarif-podpis {
+  display: none;
+}
+
+.tarif-zag {
+  margin: 0 0 14px;
+
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.15;
+  text-transform: uppercase;
+
+  text-align: center;
+}
+
+.tarif-tekst {
+  margin-bottom: 18px;
+
+  font-size: 1rem;
+  line-height: 1.6;
+
+  text-align: center;
+
+  color: rgba(255,255,255,0.9);
+}
+
+.tarif-spisok {
+  width: 100%;
+
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  text-align: center;
+}
+
+.tarif-spisok li {
+  position: relative;
+  padding-left: 0;
+
+  color: rgba(255,255,255,0.92);
+
+  font-size: 0.95rem;
+}
+
+
+.stek-centr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.forma {
+   width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  display: grid;
+  gap: 12px;
+  padding: 28px;
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(70,95,82,0.14);
+  border-radius: 24px;
+  box-shadow:
+    0 10px 30px rgba(45,55,50,0.08);
+}
+
+.blok-centr .forma {
+  text-align: center;
+}
+
+.forma-dop {
+  margin-top: 12px;
+}
+
+.forma-knopki {
+  justify-content: center;
+}
+
+
+label {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+}
+
+input,
+select,
+textarea {
+  border-radius: 10px;
+  border: 1px solid rgba(75, 100, 88, 0.22);
+  padding: 10px;
+  background: #e8f0eb;
+  color: var(--tekst);
+}
+
+.grafik {
+  margin-top: 12px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 400px;
+  width: 100%;
+  padding: 14px 18px 16px;
+  text-align: center;
+  background: #e4ebe6;
+  border: 1px solid rgba(70, 95, 82, 0.2);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  margin: 20px auto 0;
+}
+
+
+.grafik-fon {
+  height: 11px;
+  background: rgba(60, 80, 70, 0.14);
+  border-radius: 999px;
+  margin-top: 8px;
+}
+
+.grafik-zaliv {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #6d9480, #9db5a8);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.podskazka {
+  margin: 0;
+  font-size: 14px;
+  color: #5f7268;
+}
+
+
+
+.okno {
+  position: fixed;
+  inset: 0;
+  display: none;
+  z-index: 50;
+}
+
+.okno-vidno {
+  display: block;
+}
+
+.okno-fon {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.okno-boksy {
+  position: relative;
+  max-width: 700px;
+  margin: 50px auto;
+  background: var(--forma-fon);
+  border: 1px solid rgba(70, 95, 82, 0.16);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.okno-boksy-uzk {
+  max-width: 420px;
+  border-radius: 14px;
+}
+
+.okno-boksy-video video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.krest {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.forma-min {
+  display: grid;
+  gap: 8px;
+}
+
+
+
+
+.statya {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.statya h2 {
+  margin-top: 1.6rem;
+  font-size: 1.2rem;
+}
+
+.statya h2:first-child {
+  margin-top: 0;
+}
+
+.statya p,
+.statya ul {
+  line-height: 1.65;
+  color: #333;
+}
+
+
+
+
+.karta-blok {
+  margin: 36px 0 0;
+}
+
+.karta-zagolovok {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.karta-zagolovok h2 {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+}
+
+.karta-na-vsyu {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+.karta-ramka {
+  border: 1px solid var(--granica);
+  background: rgba(255, 255, 255, 0.75);
+  overflow: hidden;
+}
+
+.karta-ramka-pol {
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+}
+
+.karta-iframe {
+  display: block;
+  width: 100%;
+  height: min(52vh, 520px);
+  border: 0;
+}
+
+
+
+
+.skroll-liniya {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--akcent);
+  z-index: 60;
+}
+
+#cursorGlow {
+  position: fixed;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(70, 120, 95, 0.35);
+  box-shadow:
+    0 0 0 2px rgba(255, 255, 255, 0.35) inset,
+    0 0 0 5px rgba(130, 175, 150, 0.12),
+    0 0 22px 6px rgba(100, 150, 120, 0.18);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+}
+
+.pojavilos {
+  opacity: 0.25;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.pojavilos-vidno {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 900px) {
+  .tarify {
+    grid-template-columns: 1fr;
+  }
+
+  .galereya-setka {
+    grid-template-columns: 1fr;
+  }
+
+  .galereya-kart-shirokaya {
+    grid-column: auto;
+  }
+
+  .navig-shapka {
+    flex-direction: column;
+    padding: 12px 0;
+  }
+
+  .menyu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menyu a {
+    flex: 1 1 42%;
+    min-width: 110px;
+  }
+
+  .logotip-obvodka {
+    font-size: clamp(1.3rem, 6vw, 1.65rem);
+    -webkit-text-stroke-width: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    background: var(--fon);
+  }
+
+  .geroj::before {
+    display: none;
+  }
+
+  .pojavilos {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+#plans {
+  text-align: center;
+}
+
+#plans h2 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+#plans .vvedenie {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}

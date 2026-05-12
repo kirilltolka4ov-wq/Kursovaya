@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Club — Соглашение</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar__row">
+        <a class="logo" href="../index.html#top">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__name">Pulse Club</span>
+        </a>
+      </div>
+    </header>
+    <main>
+      <section class="section">
+        <div class="wrap">
+          <div class="kicker">Документ</div>
+          <h1 class="h1">Пользовательское соглашение (демо)</h1>
+          <p class="muted">
+            Учебный проект. Раздел “База” показывает кнопки **Фильтр/Добавить/Изменить/Удалить** и формирует текст “запроса”.
+          </p>
+          <p class="muted" style="margin-top: 10px">
+            Вход нужен, чтобы показать идею прав доступа: без авторизации редактирование недоступно.
+          </p>
+          <div style="margin-top: 16px">
+            <a class="btn btn--ghost" href="../index.html#top">На главную</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer__row">
+        <div class="muted">© <span id="year"></span> Pulse Club (учебный проект)</div>
+        <div class="footer__links"><a href="../index.html#top">На главную</a></div>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
